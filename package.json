@@ -27,7 +27,7 @@
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/livshitz/audio.libx.js.git"
+        "url": "git+https://github.com/Livshitz/audio.libx.js.git"
     },
     "bugs": {
         "url": "https://github.com/livshitz/audio.libx.js/issues"
