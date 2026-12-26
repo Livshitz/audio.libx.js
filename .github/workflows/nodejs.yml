@@ -59,7 +59,10 @@ jobs:
       - name: Create and push tag
         run: |
           git tag "v$(node -p "require('./package.json').version")"
-          git push --follow-tags 
+
+      # Also when someone merged since the checkout: the bump goes on top of that (a plain push is refused, and the next release then repeats this version).
+      - name: Push the bump and the tag
+        uses: Livshitz/ts-scaffold/.github/actions/land-release@land-release-v1
 
 permissions:
   contents: write
